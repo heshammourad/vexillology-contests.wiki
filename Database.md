@@ -39,7 +39,7 @@
 * **rating**
 * **last_modified** - this is currently time_created, need to update the trigger so it updates the date properly
 
-# views
+# Views
 ## hall_of_fame
 This pulls entry and contest data for flag winners used to populate the [hall of fame page](https://www.vexillologycontests.com/hallOfFame). It has been updated to pull the data from the local voting contests as well.
 
