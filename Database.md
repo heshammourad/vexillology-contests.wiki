@@ -1,4 +1,4 @@
-![postgres - vexillology_contests_staging](https://user-images.githubusercontent.com/21203724/215026363-7fc31e5d-ffcb-4b98-b3b4-4e5387041248.png)
+![postgres - vexillology_contests_staging](https://user-images.githubusercontent.com/21203724/218639721-e39643e9-dd04-4b7f-9097-af8d96d5105a.png)
 
 # Tables
 ## contests
@@ -27,6 +27,10 @@
 * **description**
 * **name** - these three fields were only populated for the winners, but for local voting I copied all the data into here
 * **removed** - there's only a single flag with this checked, so I can't remember what this is for
+
+## users
+* **username** - reddit username
+* **contest_reminders** - whether the user has signed up for contest reminders
 
 ## votes
 * **contest_id**
