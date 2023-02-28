@@ -1,4 +1,4 @@
-![postgres - vexillology_contests_staging](https://user-images.githubusercontent.com/21203724/218639721-e39643e9-dd04-4b7f-9097-af8d96d5105a.png)
+![postgres - vexillology_contests](https://user-images.githubusercontent.com/21203724/221759108-e7a9b5cb-e235-4f90-8e90-113147eb4ddb.png)
 
 # Tables
 ## contests
@@ -14,10 +14,15 @@
 * **subtext** - this is for the bullet points HTML that we display during voting, might use CMS in the future and get rid of this
 * **local_voting** - new voting or not; used for properly display results after voting is over
 
+## contest_categories
+* **contest_id**
+* **category** - string name of category
+
 ## contest_entries
 * **contest_id**
 * **entry_id**
 * **rank** - used to populate the ranking from the winners thread, will not be needed for local voting
+* **category** - string name of category; FK in contest_categories
 
 ## entries
 * **id** - imgur slug
