@@ -2,10 +2,12 @@
 
 # Tables
 ## contest_categories
+One-to-many relationship between contests and categories
 * **contest_id**
 * **category** - string name of category
 
 ## contest_entries
+Many-to-many relationship between contests and entries
 * **contest_id**
 * **entry_id**
 * **rank** - used to populate the ranking from the winners thread; is not be needed for local voting
@@ -42,6 +44,7 @@
 * **url** - Firebase URL of image
 
 ## experiments
+Used to enable/disable experimental features
 * **name**
 * **active** - whether the feature described by the experiment should be active
 
