@@ -1,4 +1,4 @@
-![postgres - vexillology_contests](https://user-images.githubusercontent.com/21203724/221759108-e7a9b5cb-e235-4f90-8e90-113147eb4ddb.png)
+![postgres - vexillology_contests](https://github.com/heshammourad/vexillology-contests/assets/21203724/1c7a9041-2173-4cae-b936-f7cf7d44a035)
 
 # Tables
 ## contests
